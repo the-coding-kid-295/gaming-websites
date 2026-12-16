@@ -10,10 +10,10 @@ here are the links
 
 single games:
 
-[https://slimeranchers.com](https://slimeranchers.com)
+[slime rancher](https://slimeranchers.com)
 
 multi games:
 
-[https://sites.google.com/classroom.events/view/home](https://sites.google.com/classroom.events/view/ho
+[classroom events](https://sites.google.com/classroom.events/view/home)
 
-[https://games-76.bitbucket.io/](https://games-76.bitbucket.io/)
+[76 unblocked](https://games-76.bitbucket.io/)
