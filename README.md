@@ -14,4 +14,6 @@ single games:
 
 multi games:
 
-[https://sites.google.com/classroom.events/view/home](https://sites.google.com/classroom.events/view/home)
+[https://sites.google.com/classroom.events/view/home](https://sites.google.com/classroom.events/view/ho
+
+[https://games-76.bitbucket.io/](https://games-76.bitbucket.io/)
