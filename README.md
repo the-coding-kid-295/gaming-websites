@@ -1,8 +1,8 @@
 # warnings
 
-  ### **warning some games above may not work**
+### **warning some games above may not work**
 
-  ### **warning 2 games do not save so if you want to keep your progress please do not close the tab**
+### **warning 2 games do not save so if you want to keep your progress please do not close the tab**
 
 
 
