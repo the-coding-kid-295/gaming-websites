@@ -6,13 +6,11 @@
 
 # gaming-website
 
-here are the links
-
-single games:
+## single games:
 
 [slime rancher](https://slimeranchers.com)
 
-multi games:
+## multi games:
 
 [classroom events](https://sites.google.com/classroom.events/view/home)
 
@@ -23,3 +21,4 @@ multi games:
 # proxy-websites
 
 ## fern 
+
