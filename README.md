@@ -32,4 +32,4 @@
 
 ### tung tung
 
-[only tung tung](https://s3.amazonaws.com/vbzatuq/index.html)
+[tung tung (only)](https://s3.amazonaws.com/vbzatuq/index.html)
