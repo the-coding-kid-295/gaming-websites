@@ -12,12 +12,23 @@
 
 [slime rancher](https://slimeranchers.com)
 
+[subway surfers](https://ly4fsf.csb.app/)
+
 ### multi games:
 
 [classroom events](https://sites.google.com/classroom.events/view/home)
 
 [76 unblocked](https://games-76.bitbucket.io/)
 
+[76 unblocked again](https://www.symbaloo.com/mix/unblocked-games-76-k8pl)
+
+[ugb](https://ubg005.gitlab.io/)
+
+[roll app](https://www.rollapp.com/apps)
+
+[arcade games](https://www.calculators.org/games/arcade.php)
+
+[msn](https://www.msn.com/en-us/play?)
 
 
 # proxy-websites
@@ -33,3 +44,7 @@
 ### tung tung
 
 [tung tung (only)](https://s3.amazonaws.com/vbzatuq/index.html)
+
+### firefox
+
+[firefox](https://www.rollapp.com/launch/firefox)
